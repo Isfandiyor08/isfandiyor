@@ -1,0 +1,2 @@
+# isfandiyor
+telefon tamirlash
